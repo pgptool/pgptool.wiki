@@ -1,3 +1,5 @@
 Welcome to the pgpvault wiki!
 
-Coming soon
+* [Project site](tbdLink)
+* [[Manual installation]]
+* [[Project charter]]
