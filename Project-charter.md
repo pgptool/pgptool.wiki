@@ -1,4 +1,4 @@
-# Project goal
+# Project purpose
 Provide user with features for PGP encryption and decryption.
 
 # Decisions guidelines
@@ -23,6 +23,17 @@ Technical guidelines:
 1. Exceptions -- make sure exception stack trace is never lost -- either envelope and propagate or write to log with full stack trace
 1. Java 8. This project is claimed to be a Stream madness-free zone. Don't try to implement whole feature using Streams.
 
+# General process
+
+* Every feature request is discussed before implementation
+* Check against project purpose and guidelines
+* Check against rest of application functionality (side effects taken into account)
+* Capture "How to demo" scenarios
+* Architect (determine decomposition)
+* Implement code and unit-tests (if applicable, makes sense)
+* Manual Test (at least make sure HTD scenarios pass)
+* Integrate into rest of code base (rebase on latest upstream)
+
 # Branches
 
 * `master` - contains most recent publicly released version
@@ -32,6 +43,3 @@ Technical guidelines:
 * `hotfix/x.x.x.Y` - temporary branch based on master or pilot that fixes some minor defect. when done merged to upstream branch.
 
 Every time something get's merged into `master` or `pilot` the same set of changes needs to be merged into `develop` and (if any) other `release` and `hotfix` branches.
-
-
-
