@@ -28,11 +28,12 @@ Technical guidelines:
 * Every feature request is discussed before implementation
 * Check against project purpose and guidelines
 * Check against rest of application functionality (side effects taken into account)
-* Capture "How to demo" scenarios
+* Capture How To Demo ("HTD") scenarios
 * Architect (determine decomposition)
-* Implement code and unit-tests (if applicable, makes sense)
+* Implement code
+* Implement unit-tests (if applicable and makes sense)
 * Manual Test (at least make sure HTD scenarios pass)
-* Integrate into rest of code base (rebase on latest upstream)
+* Integrate into rest of the code base (rebase on latest upstream)
 
 # Branches
 
