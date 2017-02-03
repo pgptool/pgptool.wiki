@@ -35,6 +35,14 @@ Technical guidelines:
 * Manual Test (at least make sure HTD scenarios pass)
 * Integrate into rest of the code base (rebase on latest upstream)
 
+# How To Demo scenarios
+Before each feature can be implemented it has to be supplied with a "How To Demo" (HTD) scenario. Which is a simple set of steps and expectations from the user perspective. I.e.:
+- Start app
+- Menu -> Certificates
+- Expected: list of previously imported certificates displayed in table view
+- Expected: there is a button to import existing certificate
+- Expected: After I import another certificate it appears in table
+
 # Branches
 
 * `master` - contains most recent publicly released version
