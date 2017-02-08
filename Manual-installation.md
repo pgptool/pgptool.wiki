@@ -1,4 +1,4 @@
-At this moment installer for all operation system is not implemented. It would be great if you'll decide to contribute (TBD: put link to contribute section of site) to this project and help implement this feature.
+At this moment installer for all operation system is not implemented. It would be great if you'll decide to [contribute](file:///home/sergeyk/_prj/pgptool.github.io/index.html#contribute) to this project and help implement this feature.
 
 Feature requests are already registered:
 * [Installer for MacOS](https://github.com/skarpushin/pgpvault/issues/36)
