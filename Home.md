@@ -1,4 +1,4 @@
-Welcome to the pgpvault wiki!
+Welcome to the PGP Tool wiki!
 
 * [Project site](tbdLink)
 * [[Manual installation]]
