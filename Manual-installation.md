@@ -6,7 +6,7 @@ Feature requests are already registered:
 
 Automated installer is provided for Windows only.
 
-Both manual installation and automatic installation have common prerequisite -- Java Runtime Environment which can be easily downloaded from the official Oracle's site: https://java.com/en/download/.
+Both manual installation and automatic installation have common prerequisite -- Java Runtime Environment which can be easily downloaded from the internet. I.e. https://github.com/corretto/corretto-17/releases/
 
 Ok, now here are manual installation steps:
 
@@ -21,14 +21,3 @@ If Java is installed correctly on your system you should be able to just double 
 If java is not installed correctly you might need to locate `<path>javaw` and run command line `<path>javaw -jar pgptoolgui-0.5.0.0.jar`. Obviously don't forget to substitute `<path>` with actual path to the `javaw` executable.
 
 NOTE: Application is redistributed as a self-contained jar -- all dependencies are inside this file. But it's settings are stored in user home folder `~/.pgptool`. Log can be found also in user home folder: '~/pgptool-gui.log'
-
-
-**Step 3**: Associate application with pgp, gpg, asc file types
-
-To be done. If you know how to do it please share by adding comment to above feature requests.
-
-
-**Step 4**: Add context menu item "Encrypt to PGP" to the operation system's file browser
-
-To be done. If you know how to do it please share by adding comment to above feature requests.
-
